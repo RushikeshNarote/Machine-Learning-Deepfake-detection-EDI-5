@@ -38,3 +38,6 @@ demo_samples/images/*.png
 demo_samples/audio/*.flac
 demo_samples/audio/*.wav
 demo_samples/video/*.mp4
+
+!/src/deepfake_fusion/data/
+!/src/deepfake_fusion/data/**
