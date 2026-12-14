@@ -1,0 +1,40 @@
+# Python / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+
+# Restricted datasets, media, and large checkpoints
+data/
+datasets/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.mp4
+*.avi
+*.mkv
+*.wav
+*.flac
+*.mp3
+
+# Generated experiment artifacts & reports
+artifacts/
+outputs/
+logs/
+mlruns/
+dist/
+demo_samples/images/*.png
+demo_samples/audio/*.flac
+demo_samples/audio/*.wav
+demo_samples/video/*.mp4

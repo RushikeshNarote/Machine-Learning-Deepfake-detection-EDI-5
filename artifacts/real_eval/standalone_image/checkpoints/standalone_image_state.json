@@ -1,0 +1,46 @@
+{
+  "modality": "image",
+  "selected_model": "resnet50",
+  "tau_pos": 0.7091004341131446,
+  "tau_neg": 0.22485934566155744,
+  "calibrator": {
+    "is_fit": true,
+    "coef": [
+      [
+        0.4466067504164805
+      ]
+    ],
+    "intercept": [
+      -1.9969010458737289
+    ],
+    "classes": [
+      0,
+      1
+    ]
+  },
+  "benchmark_scope": "Benchmarked on GenImage fully-generated images (seen=['SD15'], held_out=['Midjourney'], dev AUROC=0.9383)",
+  "eval_exposure_audit": "IMAGENET_OVERLAP_RISK: GenImage real images derive from ImageNet; monitor real-image false-positive calibration on held-out generators.",
+  "checkpoint_path": "artifacts/real_eval/standalone_image/checkpoints/resnet50.pt",
+  "provenance_path": "artifacts/real_eval/standalone_image/checkpoints/resnet50_provenance.json",
+  "min_quality_for_clear": 0.0,
+  "extra": {
+    "duplicate_audit": {
+      "checked_files": 6000,
+      "cross_split_duplicate_hashes": 0,
+      "passed": true,
+      "dropped_cross_split_duplicates": 0,
+      "seen_generators": [
+        "SD15"
+      ],
+      "held_out_generators": [
+        "Midjourney"
+      ],
+      "group_leakage": {
+        "total_groups": 6000,
+        "leaking_groups_count": 0,
+        "leaking_groups": {},
+        "passed": true
+      }
+    }
+  }
+}
